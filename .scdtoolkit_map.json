@@ -8,7 +8,7 @@
   },
   "game_metadata": {
     "name": "Bound Hearts",
-    "description": "Blaze Beyond Dusk, Fight On for a new Destiny. Bound Hearts Music Pack.",
+    "description": "Blaze Beyond Dusk. Fight for a new Destiny.\r\nBound Hearts Music Pack.",
     "name_width": 100
   },
   "sys_languages": null,
@@ -35,13 +35,13 @@
     },
     {
       "vanilla_filename": "music051.win32.scd",
-      "source_basename": "Another Side, Another Story.scd",
-      "source_path": "C:/Users/Joseph/Downloads/Bound By Hearts-20251202T175107Z-1-001/Bound By Hearts/Bound by Hearts (SCD)\\Another Side, Another Story.scd"
+      "source_basename": "Tension Rising.scd",
+      "source_path": "C:/Users/Joseph/Downloads/Bound By Hearts-20251202T175107Z-1-001/Bound By Hearts/Bound by Hearts (SCD)\\Tension Rising.scd"
     },
     {
       "vanilla_filename": "music114.win32.scd",
-      "source_basename": "Tension Rising.scd",
-      "source_path": "C:/Users/Joseph/Downloads/Bound By Hearts-20251202T175107Z-1-001/Bound By Hearts/Bound by Hearts (SCD)\\Tension Rising.scd"
+      "source_basename": "2-33 Open Your Heart.scd",
+      "source_path": "C:/Users/Joseph/Downloads/Bound By Hearts-20251202T175107Z-1-001/Bound By Hearts/New Uploads\\2-33 Open Your Heart.scd"
     },
     {
       "vanilla_filename": "music091.win32.scd",
